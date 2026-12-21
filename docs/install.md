@@ -42,9 +42,11 @@ The unit's flash shows up as a normal drive on the computer. A full copy lets yo
 
 > The SD card (if any) is a separate drive, `NAVIGONSD`. Back it up the same way if it holds something you want to keep.
 
-### 3. Build ModernShell
+### 3. Get ModernShell
 
-There are no ready-made downloads yet. Building takes one command in a Docker container, see [building.md](building.md):
+Download **`ModernShell-v0.5.0.zip`** from the [latest release](https://github.com/brynoo/4nsf-modernshell/releases/latest) and unzip it. You get the folder `ModernShell/`.
+
+Or build it yourself with one command in a Docker container (see [building.md](building.md)); the result is in `build/ModernShell/`:
 
 ```sh
 git clone --recursive https://github.com/brynoo/4nsf-modernshell.git
@@ -52,7 +54,7 @@ cd 4nsf-modernshell
 make package
 ```
 
-The result is the folder `build/ModernShell/`:
+Either way, the folder looks like this:
 
 ```
 ModernShell/
@@ -65,7 +67,7 @@ ModernShell/
 ### 4. Copy it to the unit
 
 1. Connect the unit over USB again (step 2.1-2.2).
-2. Copy the folder `build/ModernShell` into `NAVIGON/Apps/`, so that you get `NAVIGON/Apps/ModernShell/ModernShell.exe`.
+2. Copy the folder `ModernShell` into `NAVIGON/Apps/`, so that you get `NAVIGON/Apps/ModernShell/ModernShell.exe`.
 3. **Eject** the drive in Finder / Explorer first, *then* unplug the cable.
 
 ### 5. First try: start it from the stock menu
@@ -166,7 +168,7 @@ Undo: delete the patched file and rename `PhoneApplication.exe.orig` back.
 
 ### 2. Build and flash the ESP32 firmware
 
-See [building.md → ESP32 firmware](building.md#esp32-firmware). In short, with the board on USB:
+Download **`ModernShell-ESP32-v0.5.0.zip`** from the [latest release](https://github.com/brynoo/4nsf-modernshell/releases/latest), unzip it, and follow `FLASH.txt` inside (one `esptool` command). Or build it yourself, see [building.md → ESP32 firmware](building.md#esp32-firmware). In short, with the board on USB:
 
 ```sh
 cd esp32/ms_esp32_pan_live

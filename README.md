@@ -73,12 +73,12 @@ Details: [install guide, part 2](docs/install.md#part-2-the-esp32-optional) and 
 ## Quick start
 
 1. **Back up** the whole unit over USB (it shows up as a drive called `NAVIGON`). → [install.md, step 2](docs/install.md#2-back-up-the-whole-unit)
-2. **Build** ModernShell: `git clone --recursive …`, then `make package` (needs Docker). → [building.md](docs/building.md)
-3. **Copy** `build/ModernShell/` to `NAVIGON/Apps/ModernShell/`. Start it from the stock menu under "more".
+2. **Download** `ModernShell-v0.5.0.zip` from the [latest release](https://github.com/brynoo/4nsf-modernshell/releases/latest) and unzip it (or build it yourself: [building.md](docs/building.md)).
+3. **Copy** the folder `ModernShell/` to `NAVIGON/Apps/ModernShell/`. Start it from the stock menu under "more".
 4. Happy? **Make it the main screen** by changing one file on the unit (and keep the original). → [install.md, step 6](docs/install.md#6-optional-make-modernshell-the-main-screen)
 5. Optional: **maps**, **voice prompts** and the **ESP32**. → [install.md](docs/install.md)
 
-There are no ready-made downloads yet: you build ModernShell yourself (one `make` command in a Docker container).
+The [releases](https://github.com/brynoo/4nsf-modernshell/releases) have the ready-made program and the ESP32 firmware. Maps and voice prompts you make yourself.
 
 ## Documentation
 
