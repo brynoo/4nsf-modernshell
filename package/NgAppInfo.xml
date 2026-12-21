@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<AppCom>
+  <Application Name="ModernShell">
+    <Exe>\My Flash Disk\Apps\ModernShell\ModernShell.exe</Exe>
+    <WindowName>ModernShell4NSF</WindowName>
+    <ClassName>ModernShell4NSF</ClassName>
+    <Port>27115</Port>
+    <Group>Settings</Group>
+    <Group>StatusIndicators</Group>
+    <Group>Temperature</Group>
+    <Group>Bluetooth</Group>
+    <Group>PositionInfo</Group>
+    <IsVisible>1</IsVisible>
+    <Autostart>1</Autostart>
+    <IconName>\My Flash Disk\Apps\ModernShell\ModernShell.png</IconName>
+    <AppName lc="ger-DEU">Neue Oberfl&#228;che</AppName>
+    <AppName lc="eng-GBR">Modern Shell</AppName>
+  </Application>
+</AppCom>

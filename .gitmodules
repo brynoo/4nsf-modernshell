@@ -1,0 +1,3 @@
+[submodule "vendor/4nsf-devkit"]
+	path = vendor/4nsf-devkit
+	url = https://github.com/mrnfrancesco/4nsf-devkit.git

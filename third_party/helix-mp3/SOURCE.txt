@@ -1,0 +1,3 @@
+0c7c67a904c870e2dffc14504f9ad0d0b3641ea6 Mon Nov 16 13:02:30 2026 -0800
+from github.com/earlephilhower/ESP8266Audio src/libhelix-mp3; pgmspace.h is our shim; build with -DARDUINO (portable C branch of assembly.h)
+assembly.h: added an #undef block (ARDUINO -> portable C branch on Windows CE as well)

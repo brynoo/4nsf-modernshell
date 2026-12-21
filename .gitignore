@@ -1,0 +1,81 @@
+# ---- build output
+build/
+preview/
+esp32/**/build/
+esp32/**/managed_components/
+esp32/**/sdkconfig
+esp32/**/sdkconfig.old
+esp32/**/dependencies.lock
+__pycache__/
+*.pyc
+*.o
+*.obj
+*.a
+*.elf
+*.map
+*.exe
+*.dll
+*.bin
+*.dfu
+*.zip
+core
+core.*
+
+# ---- maps, voices and other big generated data
+*.msm
+*.msz
+*.pbf
+*.osm
+*.geojsonseq
+*.mp3
+*.wav
+*.aiff
+voice/out/
+
+# ---- never commit personal data from a unit or a phone
+# settings and the files the shell writes on the unit
+settings*.txt
+ziele*.txt
+favoriten*.txt
+fahrten*.txt
+tempo*.txt
+starts*.txt
+resume*.txt
+library*.idx
+pinfind*.txt
+esp_in.txt
+esp_out.txt
+# logs and crash dumps
+*.log
+debug*.txt
+boot*.txt
+diag*.txt
+# copies of a unit: backups, firmware, original Garmin/Navigon/VW files
+device-backup/
+backup/
+firmware/
+dump/
+NAVIGON/
+*.nfs
+*.kbi
+*.res
+*.RGBFS
+Watchdog_*.ini*
+PhoneApplication*
+# secrets: Wi-Fi/hotspot, API keys, Spotify tokens
+.env
+.env.*
+*.key
+*.pem
+secrets*
+hotspot.local.sh
+spotify*.json
+*_token*
+*.secret
+
+# ---- editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
